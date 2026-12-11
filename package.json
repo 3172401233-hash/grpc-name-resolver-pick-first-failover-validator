@@ -1,0 +1,24 @@
+{
+  "name": "grpc-name-resolver-pick-first-failover-validator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic Node.js validator for generation-fenced gRPC name resolution and pick-first failover.",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node bin/validate.js",
+    "validate:json": "node bin/validate.js --json"
+  },
+  "keywords": [
+    "grpc",
+    "resolver",
+    "pick-first",
+    "failover",
+    "validation",
+    "node-test"
+  ]
+}
